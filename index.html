@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KADR FILMS</title>
+    <meta name="description" content="Premium cinematic svadbena fotografija i filmovi iz Niša, Srbija. Bezvremenski trenuci. Filmske priče.">
+    <!-- Open Graph -->
+    <meta property="og:title" content="KADR.FILMS — Svadbena Fotografija & Filmovi">
+    <meta property="og:description" content="Premium cinematic svadbena fotografija i filmovi iz Niša, Srbija. Bezvremenski trenuci. Filmske priče.">
+    <meta property="og:image" content="assets/kadrfilms.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sr_RS">
+    <link rel="icon" type="image/jpeg" href="assets/kadrfilms.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo"><img src="assets/kadrfilms.jpg" alt="KADR.FILMS" class="preloader-logo-img">KADR<span>FILMS</span></div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <header id="navbar">
+        <nav class="nav-container">
+            <a href="index.html" class="nav-logo"><img src="assets/kadrfilms.jpg" alt="KADR.FILMS" class="nav-logo-img">KADR<span>FILMS</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link active">Početna</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="about.html" class="nav-link">O Nama</a></li>
+                <li><a href="packages.html" class="nav-link">Paketi</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="https://instagram.com/kadr.films" target="_blank" class="nav-instagram">@kadr.films</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" class="mobile-link active">Početna</a></li>
+                <li><a href="portfolio.html" class="mobile-link">Portfolio</a></li>
+                <li><a href="about.html" class="mobile-link">O Nama</a></li>
+                <li><a href="packages.html" class="mobile-link">Paketi</a></li>
+                <li><a href="contact.html" class="mobile-link">Kontakt</a></li>
+            </ul>
+            <div class="mobile-menu-footer">
+                <a href="https://instagram.com/kadr.films" target="_blank">@kadr.films</a>
+                <p>Niš, Srbija</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <!-- Postavi hero-bg.jpg (1920x1080) u assets/ folder -->
+            <img src="assets/hero-bg.jpg" alt="KADR.FILMS Hero" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal">Svadbena Fotografija & Filmovi</div>
+            <h1 class="hero-title">
+                <span class="hero-title-line reveal">KADR</span>
+                <span class="hero-title-line reveal">FILMS</span>
+            </h1>
+            <p class="hero-subtitle reveal">"Timeless moments. Cinematic stories."</p>
+            <div class="hero-cta reveal">
+                <a href="portfolio.html" class="btn btn-solid">Pogledaj Portfolio</a>
+                <a href="contact.html" class="btn btn-outline">Proveri Dostupnost</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="section about-preview" id="aboutPreview">
+        <div class="container">
+            <div class="about-preview-grid">
+                <div class="about-preview-image reveal">
+                    <div class="image-frame">
+                        <!-- Postavi luka-portrait.jpg (800x1067, 3:4) u assets/ folder -->
+                        <img src="assets/luka-portrait.jpg" alt="Luka Milošević — Osnivač KADR.FILMS" loading="lazy">
+                    </div>
+                </div>
+                <div class="about-preview-text">
+                    <span class="section-label reveal">O Autoru</span>
+                    <h2 class="section-title reveal">Vizuelna Poezija<br>Od 2019.</h2>
+                    <p class="section-text reveal">Fotografija i video su mi od početka bili način da sačuvam emociju i priču, ne samo trenutak. U svadbenim filmovima i fotografijama težim filmskom izrazu koji je bezvremenski, autentičan i emotivan. Ne režiram ljude — beležim njihovu priču onakvu kakva jeste.</p>
+                    <p class="section-text reveal">Baziran u Nišu, radim širom Srbije.</p>
+                    <a href="about.html" class="text-link reveal">Pročitaj Našu Priču <span>&rarr;</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Portfolio -->
+    <section class="section portfolio-preview" id="portfolioPreview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Izabrani Radovi</span>
+                <h2 class="section-title reveal">Izdvojene Priče</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal">
+                    <div class="portfolio-item-inner">
+                        <img src="assets/portfolio-1.jpg" alt="KADR.FILMS Portfolio" class="portfolio-img" loading="lazy">
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <div class="portfolio-item-inner">
+                        <img src="assets/portfolio-2.jpg" alt="KADR.FILMS Portfolio" class="portfolio-img" loading="lazy">
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <div class="portfolio-item-inner">
+                        <img src="assets/portfolio-3.jpg" alt="KADR.FILMS Portfolio" class="portfolio-img" loading="lazy">
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <div class="portfolio-item-inner">
+                        <img src="assets/portfolio-4.jpg" alt="KADR.FILMS Portfolio" class="portfolio-img" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta reveal">
+                <a href="portfolio.html" class="text-link">Pogledaj Sve Radove <span>&rarr;</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Film Highlight -->
+    <section class="section film-section" id="filmSection">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Svadbeni Filmovi</span>
+                <h2 class="section-title reveal">Gde Se Pokret<br>Susreće Sa Emocijom</h2>
+            </div>
+            <div class="film-player reveal">
+                <div class="film-player-inner">
+                    <!-- ZAMENI VIDEO_ID sa tvojim YouTube video ID-jem -->
+                    <!-- Primer: ako je link https://www.youtube.com/watch?v=ABC123 onda je VIDEO_ID = ABC123 -->
+                    <div class="video-embed-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/3Zo4_udiRJA?rel=0&modestbranding=1&color=white" 
+                            title="KADR.FILMS — Svadbeni Film" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+                <p class="film-caption">S & M — Elegantno venčanje u Nišu</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Reči Klijenata</span>
+                <h2 class="section-title reveal">Šta Kažu Parovi</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Film koji smo dobili je bukvalno kao pravi mali film. Svaki put kad ga gledamo, ponovo proživimo ceo dan.</p>
+                    <div class="testimonial-author">
+                        <span class="testimonial-name">Ana & Marko</span>
+                        <span class="testimonial-location">Niš, Srbija</span>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Profesionalan, nenametljiv i maksimalno posvećen. Kvalitet iznad očekivanja.</p>
+                    <div class="testimonial-author">
+                        <span class="testimonial-name">Jelena & Stefan</span>
+                        <span class="testimonial-location">Beograd, Srbija</span>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Nije samo snimio venčanje — ispričao je našu priču. Preporuka bez razmišljanja.</p>
+                    <div class="testimonial-author">
+                        <span class="testimonial-name">Milica & Nikola</span>
+                        <span class="testimonial-location">Kragujevac, Srbija</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram -->
+    <section class="section instagram-section" id="instagram">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Pratite Nas</span>
+                <h2 class="section-title reveal">@kadr.films</h2>
+            </div>
+            <div class="section-cta reveal" style="margin-top: 24px;">
+                <a href="https://instagram.com/kadr.films" target="_blank" class="btn btn-outline">Posetite Naš Instagram <span>&rarr;</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo"><img src="assets/kadrfilms.jpg" alt="KADR.FILMS" class="footer-logo-img">KADR<span>.FILMS</span></a>
+                    <p>Svadbena Fotografija & Filmovi<br>Niš, Srbija</p>
+                </div>
+                <div class="footer-nav">
+                    <div class="footer-col">
+                        <h4>Navigacija</h4>
+                        <ul>
+                            <li><a href="index.html">Početna</a></li>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="about.html">O Nama</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Informacije</h4>
+                        <ul>
+                            <li><a href="packages.html">Paketi</a></li>
+                            <li><a href="contact.html">Kontakt</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Povežite Se</h4>
+                        <ul>
+                            <li><a href="https://instagram.com/kadr.films" target="_blank">Instagram</a></li>
+                            <li><a href="mailto:info@kadr.films">Email</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KADR.FILMS. Sva prava zadržana.</p>
+                <p>Napravljeno sa strašću u Nišu</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
